@@ -10,7 +10,7 @@ Create a new account with the specified details.
    - `Authorization: Bearer <access_token>`
 * Request body:
 ```
-"balance": 2000.0,
+"balance": 2012.0,
 "color": "#0077c0",
 "currency": "USD",
 "name": "Savings",
@@ -28,7 +28,7 @@ Create a new account with the specified details.
 * Responce body:
 ```
 "id": 1234,
-"balance": 2000.0,
+"balance": 2012.0,
 "color": "#0077c0",
 "currency": "USD",
 "name": "Savings",
