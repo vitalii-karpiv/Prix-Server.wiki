@@ -1,5 +1,5 @@
 POST `/api/v1/accounts`
-Create a new account with the specified details.
+> Create a new account with the specified details.
 
 <!------------REQUEST------------>
 ## Request:
